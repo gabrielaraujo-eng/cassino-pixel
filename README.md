@@ -1,6 +1,7 @@
 # Cassino Pixel
 
 > experiência de cassino pixel-art com fichas virtuais, criada por [Gabriel Lúcio de Araújo](https://github.com/gabrielaraujo-eng).
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/cassino-pixel)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/cassino-pixel)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/cassino-pixel)
